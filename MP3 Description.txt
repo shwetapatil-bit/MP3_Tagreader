@@ -1,0 +1,13 @@
+
+Name : Shweta Kamalakar Patil
+Batch No: 25026E
+Project Name: MP3 Tag Reader and Editor Using C
+Project Description:
+
+The MP3 Tag Reader and Editor project is a command-line based application developed using the C programming language.
+This project is used to read and modify metadata (ID3 tags) stored inside MP3 audio files.
+
+MP3 files contain hidden information called tags, such as song title, artist name, album name, year, and comments.
+This project focuses on handling ID3v1 tags, which are stored in the last 128 bytes of an MP3 file.
+
+The application uses file handling concepts, structures, and command-line arguments to access and manipulate MP3 tag data efficiently.
